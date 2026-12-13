@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Póster — Lo reenviaste</title><style>
+  @page { size: 500mm 700mm; margin: 0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:500mm; height:700mm; }
+  body { font-family:"Segoe UI",system-ui,Arial,sans-serif; color:#1A1A1A; background:#F7F3EA; }
+  .page { width:500mm; height:700mm; padding:22mm 26mm 16mm; display:flex; flex-direction:column;
+          justify-content:space-between; background:#F7F3EA; }
+  .top { display:flex; justify-content:space-between; align-items:flex-start; border-bottom:2mm solid #1F3864; padding-bottom:5mm; }
+  .ods { font-size:6mm; letter-spacing:.06em; text-transform:uppercase; color:#1F3864; font-weight:700; line-height:1.3; }
+  .ods span { color:#E4572E; }
+  .marca { text-align:right; font-size:5mm; color:#5A5A5A; line-height:1.35; }
+  h1 { font-family:Georgia,serif; font-size:34mm; line-height:.98; color:#1F3864; letter-spacing:-0.015em; }
+  h1 em { font-style:normal; color:#E4572E; }
+  .sub { font-size:7.6mm; color:#2A3F63; margin-top:3mm; line-height:1.25; max-width:400mm; }
+  .gancho { font-size:6.4mm; color:#5A5A5A; margin-top:2.5mm; font-style:italic; }
+
+  .cifras { display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; }
+  .cifra { background:#1F3864; color:#F7F3EA; border-radius:3.5mm; padding:6mm 6mm 5mm; }
+  .cifra .n { font-family:Georgia,serif; font-size:20mm; line-height:.95; color:#F2B035; }
+  .cifra .t { font-size:5.6mm; line-height:1.28; margin-top:2mm; }
+  .cifra .f { font-size:4.2mm; opacity:.72; margin-top:2mm; }
+
+  .mid { display:grid; grid-template-columns:1fr 145mm; gap:8mm; align-items:center; }
+  .bloque { background:#FFFFFF; border-left:2.2mm solid #E4572E; border-radius:3mm; padding:6mm 7mm; margin-bottom:4mm; }
+  .bloque:last-child { margin-bottom:0; }
+  .bloque h2 { font-size:5.6mm; text-transform:uppercase; letter-spacing:.1em; color:#E4572E; margin-bottom:2mm; }
+  .bloque p { font-size:6.8mm; line-height:1.28; color:#22262E; }
+  .bloque p cite { font-style:normal; font-size:5.4mm; color:#6B7280; }
+  .bloque.alt { border-left-color:#2A7F7F; }
+  .bloque.alt h2 { color:#2A7F7F; }
+  .ilust svg { width:100%; height:auto; display:block; }
+
+  .pasos h2 { font-size:6.8mm; color:#1F3864; text-transform:uppercase; letter-spacing:.09em; margin-bottom:3.5mm; }
+  .grid4 { display:grid; grid-template-columns:repeat(4,1fr); gap:4.5mm; }
+  .paso { background:#FFFFFF; border-radius:3mm; padding:6mm 5mm 5.5mm; border-top:2mm solid #1F3864; }
+  .paso .n { font-family:Georgia,serif; font-size:11mm; color:#E4572E; line-height:1; }
+  .paso h3 { font-size:5.9mm; color:#1F3864; margin:2mm 0 1.5mm; }
+  .paso p { font-size:5.2mm; line-height:1.26; color:#3A3F47; }
+
+  .banda { background:#FFFFFF; border-radius:3mm; padding:5mm 7mm; border-top:1.8mm solid #C9A227; }
+  .banda-t { font-size:5.4mm; text-transform:uppercase; letter-spacing:.11em; color:#1F3864; margin-bottom:2.5mm; font-weight:700; }
+  .chips { display:flex; flex-wrap:wrap; gap:2.6mm; }
+  .chips span { font-size:4.9mm; color:#3A3F47; background:#F2ECDF; border:0.4mm solid #E0D6C2; border-radius:20mm; padding:1.4mm 4.6mm; white-space:nowrap; }
+
+  .cierre { display:grid; grid-template-columns:1fr 82mm; gap:7mm; align-items:stretch; }
+  .accion { background:#E4572E; color:#FFF; border-radius:4mm; padding:7mm 8mm; }
+  .accion h2 { font-size:5.4mm; text-transform:uppercase; letter-spacing:.12em; opacity:.92; margin-bottom:2.5mm; }
+  .accion p { font-size:7.6mm; line-height:1.22; font-weight:600; }
+  .accion p b { color:#FFE0B2; }
+  .qrbox { background:#FFFFFF; border:0.6mm solid #D8DEE9; border-radius:4mm; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:4mm; text-align:center; }
+  .qrbox img { width:42mm; height:42mm; display:block; }
+  .qrbox p { font-size:4.1mm; color:#5A5A5A; margin-top:2.5mm; line-height:1.25; }
+
+  .pie { border-top:0.6mm solid #C9CFDA; padding-top:3.5mm; display:flex; justify-content:space-between; gap:7mm; font-size:4.1mm; color:#5A5A5A; line-height:1.32; }
+  .pie b { color:#1F3864; }
+</style></head>
+<body><div class="page">
+
+  <div class="top">
+    <div class="ods">ODS 16 · Paz, justicia e instituciones sólidas<br><span>Meta 16.10 — acceso público a la información</span></div>
+    <div class="marca">Grupo 3<br>Gestión del Aprendizaje y Cultura Digital<br>24UC-00540 · NRC 39020</div>
+  </div>
+
+  <div>
+    <h1>Lo reenviaste.<br><em>Y era falso.</em></h1>
+    <div class="sub">Una cadena llega a cien personas antes de que alguien la verifique. Estos son los cuatro pasos que cortan la cadena.</div>
+    <div class="gancho">¿Cuántas veces compartiste algo “por si acaso”?</div>
+  </div>
+
+  <div class="cifras">
+    <div class="cifra"><div class="n">&gt;94 %</div><div class="t">de los latinoamericanos tuvo acceso a una noticia falsa en el último año.</div><div class="f">Kaspersky, 2025</div></div>
+    <div class="cifra"><div class="n">45 %</div><div class="t">no sabe reconocer una noticia falsa cuando la tiene delante.</div><div class="f">Kaspersky, 2025</div></div>
+    <div class="cifra"><div class="n">33 %</div><div class="t">de los peruanos creyó en una noticia falsa que encontró en redes. El 55 % se topó con una.</div><div class="f">Flores Córdova, 2025</div></div>
+  </div>
+
+  <div class="mid">
+    <div>
+      <div class="bloque">
+        <h2>El problema</h2>
+        <p>La información falsa no gana por ser creíble: gana por rápida. Quien la reenvía casi nunca es un mentiroso; es alguien que confió en quien se la mandó. <cite>(Kaspersky, 2025)</cite></p>
+      </div>
+      <div class="bloque alt">
+        <h2>Por qué se comparte</h2>
+        <p>Porque activa la emoción antes que la razón: miedo, indignación, sorpresa. Y porque el canal es el más cotidiano: el 66 % de los peruanos abre WhatsApp al menos una vez por hora. <cite>(La Cámara, 2025)</cite></p>
+      </div>
+    </div>
+    <div class="ilust">
+<svg viewBox="0 0 600 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración: un teléfono en un bus del que salen tarjetas duplicadas; una lupa revisa una de ellas">
+  <circle cx="300" cy="352" r="250" fill="#EDE6D6"/>
+  <circle cx="300" cy="352" r="250" fill="none" stroke="#1F3864" stroke-opacity="0.10" stroke-width="2"/>
+  <g opacity="0.95">
+    <rect x="52" y="150" width="104" height="132" rx="9" fill="#E4572E" transform="rotate(-16 104 216)"/>
+    <rect x="96" y="252" width="96" height="122" rx="9" fill="#2A7F7F" transform="rotate(-7 144 313)"/>
+    <rect x="432" y="168" width="104" height="132" rx="9" fill="#1F3864" transform="rotate(14 484 234)"/>
+    <rect x="416" y="268" width="96" height="122" rx="9" fill="#C9A227" transform="rotate(7 464 329)"/>
+    <rect x="140" y="470" width="96" height="118" rx="9" fill="#1F3864" opacity="0.85" transform="rotate(5 188 529)"/>
+    <rect x="404" y="468" width="96" height="118" rx="9" fill="#E4572E" opacity="0.9" transform="rotate(-5 452 527)"/>
+  </g>
+  <g stroke="#F7F3EA" stroke-width="5.5" stroke-linecap="round" opacity="0.85">
+    <line x1="70" y1="180" x2="138" y2="180" transform="rotate(-16 104 216)"/>
+    <line x1="70" y1="202" x2="122" y2="202" transform="rotate(-16 104 216)"/>
+    <line x1="112" y1="282" x2="172" y2="282" transform="rotate(-7 144 313)"/>
+    <line x1="450" y1="198" x2="518" y2="198" transform="rotate(14 484 234)"/>
+    <line x1="434" y1="298" x2="494" y2="298" transform="rotate(7 464 329)"/>
+    <line x1="156" y1="498" x2="216" y2="498" transform="rotate(5 188 529)"/>
+    <line x1="420" y1="496" x2="480" y2="496" transform="rotate(-5 452 527)"/>
+  </g>
+  <rect x="206" y="196" width="188" height="316" rx="26" fill="#1F3864"/>
+  <rect x="217" y="212" width="166" height="284" rx="16" fill="#F7F3EA"/>
+  <rect x="217" y="212" width="166" height="62" fill="#E4572E" opacity="0.92"/>
+  <g stroke="#1F3864" stroke-width="5" stroke-linecap="round" opacity="0.55">
+    <line x1="236" y1="308" x2="362" y2="308"/>
+    <line x1="236" y1="332" x2="338" y2="332"/>
+    <line x1="236" y1="356" x2="354" y2="356"/>
+    <line x1="236" y1="404" x2="328" y2="404"/>
+  </g>
+  <rect x="270" y="486" width="60" height="8" rx="4" fill="#F7F3EA" opacity="0.55"/>
+  <circle cx="392" cy="446" r="72" fill="#F7F3EA" fill-opacity="0.94" stroke="#2A7F7F" stroke-width="14"/>
+  <path d="M446 500 L503 557" stroke="#2A7F7F" stroke-width="26" stroke-linecap="round"/>
+  <path d="M363 446 l21 23 l43 -48" fill="none" stroke="#E4572E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+  </div>
+
+  <div class="pasos">
+    <h2>Los cuatro pasos</h2>
+    <div class="grid4">
+      <div class="paso"><div class="n">1</div><h3>Fuente original</h3><p>¿Quién lo publicó primero? Abre la nota en el medio citado, no la captura.</p></div>
+      <div class="paso"><div class="n">2</div><h3>Fecha</h3><p>¿Cuándo ocurrió? Compara la fecha de publicación con la de los hechos.</p></div>
+      <div class="paso"><div class="n">3</div><h3>Autor</h3><p>¿Existe y es especialista? Busca su nombre y el historial del medio.</p></div>
+      <div class="paso"><div class="n">4</div><h3>Imagen o video</h3><p>¿Corresponde al hecho? Búsqueda inversa en Google Lens o TinEye.</p></div>
+    </div>
+  </div>
+
+  <div class="banda">
+    <div class="banda-t">Señales de alerta</div>
+    <div class="chips">
+      <span>Sin autor identificable</span><span>Solo existe como captura</span>
+      <span>Fecha que no coincide</span><span>Dominio desconocido</span>
+      <span>Imagen reutilizada</span><span>Pide reenviar con urgencia</span>
+    </div>
+  </div>
+
+  <div class="cierre">
+    <div class="accion">
+      <h2>Qué hacer</h2>
+      <p>Verifica antes de reenviar. Si no puedes confirmarlo, no es falso: es <b>no verificable</b>, y tampoco se comparte.</p>
+    </div>
+    <div class="qrbox">
+      <img src="qr_sitio.png" alt="Código QR que lleva al sitio del proyecto y al juego Detector de bulos">
+      <p>Escanea y juega al detector de bulos.</p>
+    </div>
+  </div>
+
+  <div class="pie">
+    <div><b>Citas en el texto (APA 7):</b> Kaspersky (2025); Flores Córdova (2025), con datos de Broadminded para Sherlock Communications; La Cámara (2025); UNESCO (2021); Naciones Unidas, meta 16.10. Referencias completas en el sitio.</div>
+    <div style="text-align:right"><b>Ilustración:</b> elaboración propia en vectores (CC BY 4.0).<br>Póster académico · 50 × 70 cm</div>
+  </div>
+
+</div></body></html>
