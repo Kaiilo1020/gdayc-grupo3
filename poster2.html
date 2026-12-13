@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Póster v2</title>
+<style>
+@page{size:500mm 700mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:500mm;height:700mm}
+body{font-family:"Segoe UI",system-ui,Arial,sans-serif;color:#101828}
+.page{position:relative;width:500mm;height:700mm;background:#F7F3EA;overflow:hidden;display:flex;flex-direction:column}
+
+/* fondo */
+.bg{position:absolute;inset:0;background:url('img/fondo_11.jpg') center/cover no-repeat;opacity:.55}
+.grain{position:absolute;inset:0;background-image:radial-gradient(#1F3864 0.5px, transparent 0.6px);background-size:3mm 3mm;opacity:.05}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,243,234,.55) 0%,rgba(247,243,234,.9) 28%,rgba(247,243,234,.94) 100%)}
+
+.wrap{position:relative;z-index:2;display:flex;flex-direction:column;height:100%;padding:18mm 22mm 12mm;gap:6mm}
+
+/* cabecera */
+.top{display:flex;justify-content:space-between;align-items:center;font-size:5.4mm;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#1F3864}
+.top .r{font-weight:600;letter-spacing:.08em;color:#3A3F47}
+
+/* titular */
+.hero{display:grid;grid-template-columns:1fr 132mm;gap:10mm;align-items:end}
+h1{font-family:Georgia,serif;font-size:46mm;line-height:.93;letter-spacing:-.025em;color:#1F3864}
+h1 .fal{display:inline-block;position:relative;color:#E4572E}
+
+.sub{font-size:8.2mm;line-height:1.28;color:#22304A;border-left:2.5mm solid #1F3864;padding-left:6mm}
+.sub b{color:#E4572E}
+
+/* collage de titulares falsos */
+.mid{display:grid;grid-template-columns:1fr 148mm;gap:10mm;align-items:stretch}
+.collage{display:flex;flex-direction:column;justify-content:center;height:100%;gap:0}
+.lateral{display:flex;flex-direction:column;justify-content:space-between;gap:4mm}
+.lat-box{background:#FFFDF8;border-left:2.4mm solid #E4572E;border-radius:2.5mm;padding:6mm 6.5mm}
+.lat-box h2{font-size:6.2mm;text-transform:uppercase;letter-spacing:.11em;color:#E4572E;margin-bottom:3mm}
+.lat-box p{font-size:5.8mm;line-height:1.26;color:#2A3345}
+.lat-box p+p{margin-top:3mm}
+.lat-propa{background:#FFFDF8;border-radius:2.5mm;padding:6mm 6.5mm;border:.5mm solid #D9D2C2}
+.pp-t{font-size:5.8mm;text-transform:uppercase;letter-spacing:.12em;color:#1F3864;font-weight:800;margin-bottom:4mm}
+.pp-row{display:grid;grid-template-columns:16mm 1fr;align-items:center;gap:3mm;margin-bottom:3mm}
+.pp-row span{font-family:Georgia,serif;font-size:11mm;line-height:.9;color:#E4572E}
+.pp-row i{display:block;height:.8mm;background:repeating-linear-gradient(90deg,#1F3864 0 3mm,transparent 3mm 6mm);opacity:.35}
+.pp-row b{font-size:5.2mm;font-weight:600;color:#2A3345}
+.pp-row.fin span{color:#1F3864}
+.pp-row.fin b{color:#1F3864;font-weight:800}
+.lat-cita{background:#1F3864;color:#F7F3EA;border-radius:2.5mm;padding:7mm 6.5mm}
+.lat-cita p{font-family:Georgia,serif;font-size:6.6mm;line-height:1.22;font-style:italic}
+.card{position:relative;width:152mm;background:#FFFDF8;border:.5mm solid #D9D2C2;border-radius:2.5mm;padding:8mm 7mm 11mm;box-shadow:1.5mm 1.5mm 0 rgba(31,56,100,.14)}
+.card .src{display:flex;align-items:center;gap:3mm;font-size:5.1mm;color:#6B7280;margin-bottom:4mm}
+.card .dot{width:7mm;height:7mm;border-radius:50%;background:#1F3864}
+.card p{font-family:Georgia,serif;font-size:9.4mm;line-height:1.16;color:#101828}
+.stamp{position:absolute;right:5mm;bottom:4mm;font-size:6.4mm;font-weight:800;letter-spacing:.18em;padding:2mm 4mm;border:1mm solid #E4572E;color:#E4572E;transform:rotate(-4deg);opacity:.92}
+.stamp.nv{border-color:#1F3864;color:#1F3864}
+.c1{transform:rotate(-2.4deg)}
+.c2{margin-left:40mm;margin-top:-13mm;transform:rotate(1.8deg);z-index:3}
+.c3{margin-left:4mm;margin-top:-13mm;transform:rotate(-1deg);z-index:2}
+
+/* cifras */
+.cifras{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.2mm solid #1F3864;border-bottom:.4mm solid #C9CFDA;padding:6mm 0}
+.cif{border-right:.4mm solid #D9D2C2;padding-right:6mm}
+.cif:last-child{border-right:0}
+.cif b{display:block;font-family:Georgia,serif;font-size:20mm;line-height:.9;color:#1F3864}
+.cif b i{font-style:normal;color:#E4572E}
+.cif sup{font-size:3.6mm;color:#E4572E;font-weight:800;vertical-align:super;margin-left:1mm}
+.cif span{display:block;font-size:5.4mm;line-height:1.22;margin-top:2mm;color:#2A3345}
+
+/* pasos */
+.pasos-t{font-size:6.4mm;text-transform:uppercase;letter-spacing:.13em;color:#1F3864;font-weight:800;margin-bottom:-2mm}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm}
+.paso{background:#1F3864;color:#F7F3EA;border-radius:2.5mm;padding:6mm 5.5mm 7mm;display:flex;flex-direction:column;min-height:92mm}
+.paso .n{font-family:Georgia,serif;font-size:19mm;line-height:.85;color:#F2B035}
+.paso h3{font-size:7mm;margin:4mm 0 2.5mm;color:#FFFDF8}
+.paso p{font-size:5.6mm;line-height:1.28;color:#D8DEEC}
+.paso:nth-child(2){background:#24427A}
+.paso:nth-child(3){background:#2A4A86}
+.paso:nth-child(4){background:#30508F}
+
+/* cierre */
+.cierre{display:grid;grid-template-columns:1fr 78mm;gap:8mm;margin-top:2mm}
+.cta{background:#E4572E;color:#fff;border-radius:3mm;padding:6mm 8mm;display:flex;flex-direction:column;justify-content:center}
+.cta .k{font-size:5mm;letter-spacing:.2em;text-transform:uppercase;opacity:.9}
+.cta p{font-size:9.8mm;line-height:1.18;font-weight:700;margin-top:2mm}
+.qr{background:#FFFDF8;border-radius:3mm;padding:5mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3mm}
+.qr img{width:52mm;height:52mm}
+.qr span{font-size:5mm;color:#3A3F47;text-align:center;line-height:1.2}
+
+/* pie */
+.pie{border-top:.4mm solid #C9CFDA;padding-top:3.5mm;display:flex;justify-content:space-between;gap:8mm;font-size:4.9mm;line-height:1.28;color:#3A3F47}
+.pie b{color:#1F3864}
+</style></head><body><div class="page">
+<div class="bg"></div><div class="grain"></div><div class="veil"></div>
+
+<div class="wrap">
+  <div class="top"><div>ODS 16 · Meta 16.10</div><div class="r">Grupo 3 · GDAYC · 24UC-00540</div></div>
+
+  <div class="hero">
+    <h1>Lo reenviaste.<br><span class="fal">Y era falso.</span></h1>
+    <div class="sub">Una cadena llega a cien personas antes de que alguien la abra. <b>Cuatro verificaciones</b> la cortan.</div>
+  </div>
+
+  <div class="mid">
+   <div class="collage">
+    <div class="card c1">
+      <div class="src"><span class="dot"></span>Mensaje reenviado · 4 veces</div>
+      <p>Hallan a un niño desaparecido en el sótano de un supermercado</p>
+      <div class="stamp">FALSO</div>
+    </div>
+    <div class="card c2">
+      <div class="src"><span class="dot"></span>Publicación viral · 12 mil compartidos</div>
+      <p>Así fue la protesta de ayer en Lima</p>
+      <div class="stamp">FALSO</div>
+    </div>
+    <div class="card c3">
+      <div class="src"><span class="dot"></span>Audio sin fuente · 2 minutos</div>
+      <p>El Congreso aprobó eliminar las vacaciones</p>
+      <div class="stamp nv">NO VERIFICABLE</div>
+    </div>
+   </div>
+
+   <div class="lateral">
+     <div class="lat-box">
+       <h2>Por qué se comparte</h2>
+       <p>Porque activa la emoción antes que la razón: miedo, indignación, sorpresa.</p>
+       <p>Y porque llega por donde más confiamos: el grupo de la familia, el chat del aula, el audio del amigo.</p>
+     </div>
+     <div class="lat-propa">
+       <div class="pp-t">Cómo se propaga</div>
+       <div class="pp-row"><span>1</span><i></i><b>persona lo reenvía</b></div>
+       <div class="pp-row"><span>10</span><i></i><b>grupos lo reciben</b></div>
+       <div class="pp-row"><span>100</span><i></i><b>chats lo comparten</b></div>
+       <div class="pp-row fin"><span>0</span><i></i><b>verificaciones hechas</b></div>
+     </div>
+     <div class="lat-cita">
+       <p>El problema no es que la gente sea crédula: es que confía en quien le manda el mensaje.</p>
+     </div>
+   </div>
+  </div>
+
+  <div class="cifras">
+    <div class="cif"><b>&gt;94<i>%</i></b><span>de los latinoamericanos estuvo expuesto a una noticia falsa el último año<sup>1</sup></span></div>
+    <div class="cif"><b>45<i>%</i></b><span>de los latinoamericanos no sabe reconocer una noticia falsa<sup>1</sup></span></div>
+    <div class="cif"><b>33<i>%</i></b><span>de los peruanos creyó una noticia falsa que vio en redes<sup>2</sup></span></div>
+    <div class="cif"><b>66<i>%</i></b><span>de los peruanos abre WhatsApp al menos una vez por hora<sup>3</sup></span></div>
+  </div>
+
+  <div class="pasos-t">Las cuatro verificaciones</div>
+  <div class="pasos">
+    <div class="paso"><div class="n">1</div><h3>Fuente original</h3><p>¿Quién lo publicó primero? Abre la nota en el medio citado, nunca la captura.</p></div>
+    <div class="paso"><div class="n">2</div><h3>Fecha</h3><p>¿Cuándo ocurrió? Una noticia cierta de otro año también engaña.</p></div>
+    <div class="paso"><div class="n">3</div><h3>Autor</h3><p>¿Quién lo firma? ¿Es especialista? Busca su nombre y el historial del medio.</p></div>
+    <div class="paso"><div class="n">4</div><h3>Imagen</h3><p>¿Corresponde al hecho? Búsqueda inversa en Google Lens o TinEye.</p></div>
+  </div>
+
+  <div class="cierre">
+    <div class="cta">
+      <div class="k">QUÉ HACER</div>
+      <p>Verifica antes de reenviar.<br>Si no puedes confirmarlo, no es falso: es no verificable, y tampoco se comparte.</p>
+    </div>
+    <div class="qr"><img src="qr_sitio.png" alt="QR al sitio y al juego"><span>Escanea y juega al detector de bulos</span></div>
+  </div>
+
+  <div class="pie">
+    <div><b>1</b> Kaspersky (2025). &nbsp;<b>2</b> Flores Córdova (2025), con datos de Broadminded para Sherlock Communications. &nbsp;<b>3</b> La Cámara (2025). &nbsp;Marco: UNESCO (2021).</div>
+    <div style="text-align:right">Ilustración propia · CC BY 4.0</div>
+  </div>
+</div>
+</div></body></html>
